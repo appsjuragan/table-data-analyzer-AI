@@ -1,0 +1,6 @@
+id,name,age,email,status
+1,Alice,30,alice@example.com,active
+2,Bob,-5,bob@example.com,inactive
+3,Charlie,40,charlie.com,active
+4,David,25,,suspended
+5,Eve,150,eve@example.com,active
